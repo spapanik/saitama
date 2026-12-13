@@ -1,0 +1,17 @@
+site:
+  name: saitama
+content:
+  include:
+    - src: ../LICENSE.md
+      as: LICENSE.md
+  nav:
+    - Home: README.md
+    - Installation: installation.md
+    - Configuration: configuration.md
+    - Usage: usage.md
+    - About:
+        - License: LICENSE.md
+        - Changelog: CHANGELOG.md
+        - Code of Conduct: CODE_OF_CONDUCT.md
+repo:
+  url: https://github.com/spapanik/saitama

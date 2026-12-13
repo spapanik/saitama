@@ -8,9 +8,17 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
 
 ### Changed
 
-- Use dj_settings to parse the settings
-- Dropped python 3.8 support
-- Dropped python 3.9 support
+- `punch migrate` and `punch test` reject non-integer `--port` values
+  during argument parsing.
+
+### Removed
+
+- Dropped Python 3.9 and 3.10 support. Python 3.11 is now the minimum.
+
+### Fixed
+
+- Quote PostgreSQL identifiers when creating or dropping databases and
+  invoking SQL test functions, so names that require quoting work.
 
 ## [0.6.0] - 2024-01-06
 
@@ -80,7 +88,7 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
 
 [Keep a Changelog]: https://keepachangelog.com/en/1.1.0/
 [Semantic Versioning]: https://semver.org/spec/v2.0.0.html
-[Unreleased]: https://github.com/spapanik/saitama/compare/v0.6.0...master
+[Unreleased]: https://github.com/spapanik/saitama/compare/v0.6.0...main
 [0.6.0]: https://github.com/spapanik/saitama/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/spapanik/saitama/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/spapanik/saitama/compare/v0.3.1...v0.4.0
